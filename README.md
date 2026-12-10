@@ -19,7 +19,7 @@ Analog and editorial photography, adapted by Zyberlane.
 
 ## Overview
 
-Grain Theory is an interactive analog photography concept with a 3D camera, film anatomy, cinematic scroll animation and an experimental darkroom. It is an independent portfolio concept, not a commissioned project.
+Grain Theory is an interactive analog photography project with a 3D camera, film anatomy, cinematic scroll animation and an experimental darkroom. It is an independent portfolio project, not a commissioned project.
 
 ## Project Details
 
@@ -56,5 +56,5 @@ This repository is a public showcase of the project, presenting its digital expe
 
 ## Rights & Attribution
 
-- This is an independent concept project. Names and imagery belong to their respective owners, and no affiliation or endorsement is implied.
+- This is an independent portfolio project. Names and imagery belong to their respective owners, and no affiliation or endorsement is implied.
 - Presentation and management: Zyberlane.
